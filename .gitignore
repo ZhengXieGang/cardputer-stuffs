@@ -1,0 +1,36 @@
+# --- Build artifacts ---
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.o
+*.elf
+*.map
+*.bin
+*.merged.bin
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Local firmware artifacts (published via GitHub Releases, not committed) ---
+dist/
+
+# --- Agent / tooling internal ---
+.embeddedskills/
+.codex/
+.agents/
+
+# --- Temporary ---
+*.tmp
+*.log

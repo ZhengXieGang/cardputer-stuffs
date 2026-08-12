@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+__pycache__/
+tests/__pycache__/
+tools/__pycache__/
+
